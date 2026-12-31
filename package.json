@@ -1,0 +1,21 @@
+{
+  "name": "@marouane-elfadli/project-doctor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Will your project run on your teacher's PC? A health score, the problems and the fixes for any project.",
+  "keywords": ["audit", "code-quality", "health-check", "secrets", "students", "cli", "claude-code"],
+  "homepage": "https://github.com/Marouane-elfadli/project-doctor",
+  "repository": "github:Marouane-elfadli/project-doctor",
+  "license": "MIT",
+  "author": "Marouane El Fadli",
+  "bin": {
+    "project-doctor": "skills/project-doctor/scripts/project-doctor.cjs"
+  },
+  "files": ["skills/"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "project-doctor",
+  "version": "1.0.0",
+  "description": "Will your project run on your teacher's PC? A health score, the problems and the fixes for any project.",
+  "author": {
+    "name": "Marouane-elfadli",
+    "url": "https://github.com/Marouane-elfadli"
+  },
+  "homepage": "https://github.com/Marouane-elfadli/project-doctor",
+  "repository": "https://github.com/Marouane-elfadli/project-doctor",
+  "license": "MIT",
+  "keywords": ["audit", "code-quality", "health-check", "secrets", "students"]
+}
